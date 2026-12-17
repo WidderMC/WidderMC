@@ -15,10 +15,11 @@ Most of my projects are built around **vanilla-friendly gameplay, server-side me
 - **[Web Hub](<https://widdermc.github.io/web-hub/>)** — A website for generating commands for [Item Rename](<https://modrinth.com/mod/widderitemrename>) and [EasyItemSign](<https://modrinth.com/mod/easyitemsign>).
 - **[Simple Marry](<https://modrinth.com/mod/simplemarry>)** — A simple mod that lets you marry other players.
 - **[AntiEnderdragonRespawn](<https://modrinth.com/datapack/antienderdragonrespawn>)** — A simple Datapack/Mod that prevents the Ender Dragon from being respawned.
-- **[Transfer Plus](https://modrinth.com/mod/transfer-plus)** — A Mod thats Add a Command thats can Connect you to a other Server.
+- **[Transfer Plus](https://modrinth.com/mod/transfer-plus)** — A mod that adds a command to connect you to another server.
 - **[Level = Border Revamped](https://modrinth.com/mod/level-border-revamped)** — Adds a border that expands as your level increases. Playable with friends!
+- **[All Items](https://modrinth.com/datapack/all-items-widder)** — A datapack/mod to collect every item, with an [icon resource pack](https://modrinth.com/resourcepack/all-items-icons)
 
-## 🪛 Not yet public:
+## 🚧 Work in Progress:
 
 - **[Play Time Tracker](https://github.com/WidderMC/PlayTimeTracker)** — Track Your Players’ Activity.
 
